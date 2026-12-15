@@ -2,37 +2,27 @@
 
 ### Privacy meets innovation.
 
-An independent technology initiative driven by curiosity, creativity and innovation.
+An independent technology initiative building software for everyday privacy, productivity and experimentation.
 
-A space to build, explore, experiment and share everything technology — from everyday software to experimental projects.
+## Featured project
+
+### [Gallery — Photos & Albums](https://github.com/PrivacyRepublic/Gallery)
+
+A private Android photo and video gallery with album management, editing and an encrypted SafeBox. An independent gallery option for Google Pixel, Motorola and other Android phones.
+
+[Download the latest APK](https://github.com/PrivacyRepublic/Gallery/releases/latest) · [Project and support](https://github.com/PrivacyRepublic/Gallery)
 
 ## What We Explore
 
-- Software & Application Development
-- Android & Desktop Applications
-- Gaming, Mods & Utilities
-- Websites & Web Development
-- Source Code & Open-Source Projects
-- Privacy & Cybersecurity
-- Automation & Scripting
-- System Optimization
-- Developer Tools & Resources
-- Emerging & Experimental Technologies
-
-## Our Philosophy
-
-Technology with purpose. Innovation without unnecessary limitations. Privacy without compromise.
-
-## Featured Projects
-
-**Gallery — Photo Albums & Vault**
-
-A modern, privacy-focused Android gallery with advanced editing, media management and a private vault.
+- Android and desktop applications
+- Web development and open-source projects
+- Privacy and cybersecurity
+- Automation, developer tools and utilities
+- Gaming and experimental technology
 
 ## Founder & Developer
 
-**Harsh Yadav**
-
+**Harsh Yadav**  
 Independent Developer & Technology Enthusiast
 
 Engineered in India. 🇮🇳
